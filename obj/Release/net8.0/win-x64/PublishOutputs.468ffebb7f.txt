@@ -1,0 +1,2 @@
+c:\Users\fleef\Desktop\CD\Barotrauma\LuaCsForBarotrauma\TempPatcher\bin\Release\net8.0\win-x64\publish\TempPatcher.pdb
+c:\Users\fleef\Desktop\CD\Barotrauma\LuaCsForBarotrauma\TempPatcher\bin\Release\net8.0\win-x64\publish\TempPatcher.exe
