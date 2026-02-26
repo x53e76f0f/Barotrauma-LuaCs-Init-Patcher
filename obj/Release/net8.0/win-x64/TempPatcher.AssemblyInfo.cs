@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TempPatcher")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb932944d2a96970f7b02b134a0de8ba7443a4bf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86c4042f7c65bbb58323cee089070162c043408f")]
 [assembly: System.Reflection.AssemblyProductAttribute("TempPatcher")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TempPatcher")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -266,7 +266,9 @@ internal static class Program
                 mr.Name == stopMethod.Name &&
                 mr.DeclaringType.FullName == stopMethod.DeclaringType.FullName)
             {
-                ins.OpCode = OpCodes.Nop;
+                // Stop() is an instance call. Replacing callvirt with nop would leave
+                // the instance reference on the stack and produce invalid IL.
+                ins.OpCode = mr.HasThis ? OpCodes.Pop : OpCodes.Nop;
                 ins.Operand = null;
                 changed = true;
             }

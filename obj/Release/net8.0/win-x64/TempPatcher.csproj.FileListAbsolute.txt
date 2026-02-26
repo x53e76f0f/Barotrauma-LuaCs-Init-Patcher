@@ -200,3 +200,4 @@ c:\Users\fleef\Desktop\CD\Barotrauma\LuaCsForBarotrauma\TempPatcher\bin\Release\
 c:\Users\fleef\Desktop\CD\Barotrauma\LuaCsForBarotrauma\TempPatcher\bin\Release\net8.0\win-x64\TempPatcher.pdb
 c:\Users\fleef\Desktop\CD\Barotrauma\LuaCsForBarotrauma\TempPatcher\obj\Release\net8.0\win-x64\TempPatcher.genruntimeconfig.cache
 c:\Users\fleef\Desktop\CD\Barotrauma\LuaCsForBarotrauma\TempPatcher\obj\Release\net8.0\win-x64\ref\TempPatcher.dll
+c:\Users\fleef\Desktop\CD\Barotrauma\LuaCsForBarotrauma\TempPatcher\obj\Release\net8.0\win-x64\TempPatcher.sourcelink.json
